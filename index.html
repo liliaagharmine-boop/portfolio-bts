@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio SIO - Lilia AGHARMINE</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --bg-light: #f4f7f6;
+            --text-dark: #333;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            background: var(--primary-color);
+            color: white;
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0.5rem 1rem;
+            font-weight: bold;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--secondary-color);
+        }
+
+        /* Sections */
+        section {
+            padding: 4rem 2rem;
+            max-width: 1000px;
+            margin: auto;
+            border-bottom: 1px solid #ddd;
+        }
+
+        h1, h2 {
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+            text-transform: uppercase;
+        }
+
+        .card {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+        }
+
+        /* PDF Viewer Styling */
+        .pdf-container {
+            margin-top: 1.5rem;
+            text-align: center;
+        }
+
+        embed {
+            width: 100%;
+            height: 500px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        .btn-download {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 10px 20px;
+            background: var(--secondary-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .btn-download:hover {
+            background: #2980b9;
+        }
+
+        /* Grid for Projects */
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        /* Contact Page */
+        .contact-info a {
+            display: block;
+            margin: 10px 0;
+            color: var(--secondary-color);
+            text-decoration: none;
+            font-size: 1.1rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: var(--primary-color);
+            color: white;
+        }
+
+        ul {
+            list-style-position: inside;
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="#presentation">PRÉSENTATION</a>
+    <a href="#bts-sio">BTS SIO</a>
+    <a href="#cv">CV</a>
+    <a href="#entreprise">MON ENTREPRISE</a>
+    <a href="#projets-ecole">MES PROJETS</a>
+    <a href="#projets-pro">PROJETS PRO</a>
+    <a href="#veille">VEILLE</a>
+    <a href="#tableau">TABLEAU RÉALISATIONS</a>
+    <a href="#contact">CONTACT</a>
+</nav>
+
+<!-- Page 1: Présentation -->
+<section id="presentation">
+    <h1>Présentation</h1>
+    <div class="card">
+        <p>Je m’appelle <strong>Lilia AGHARMINE</strong>, je suis âgée de 19 ans. Actuellement étudiante en 2ème année de BTS SIO (Systèmes Informatiques aux Organisations) en spécialité SISR (Solutions d’Infrastructures Systèmes et Réseaux) au CFA INSTA.</p>
+    </div>
+</section>
+
+<!-- Page 2: BTS SIO -->
+<section id="bts-sio">
+    <h1>BTS SIO</h1>
+    <div class="card">
+        <p>Le BTS Services Informatiques aux Organisations est le résultat d’une rénovation en profondeur du BTS Informatique de Gestion. Il remplace ce dernier depuis la rentrée 2011.</p>
+        
+        <h3>Les Objectifs du BTS SIO :</h3>
+        <p>Le diplômé du BTS SIO est formé à la mise en place de services informatiques en tant que salarié au sein des organisations (entreprises, administrations, PME, PMI, etc…) soit en tant que consultant d’une SSII, d’une société éditrice de logiciels ou d’une société de conseils.</p>
+
+        <h3 style="margin-top:20px">L'option SISR (Infrastructure, Systèmes et Réseaux)</h3>
+        <ul>
+            <li>Installation & Sécurisation des serveurs, réseaux et équipements.</li>
+            <li>Administration & Maintenance des parcs informatiques et des postes clients.</li>
+            <li>Gestion des actifs et supervision des équipements d'interconnexion.</li>
+            <li>Support & Résolution d'incidents pour garantir la qualité de service.</li>
+        </ul>
+
+        <h3>L'option SLAM (Solutions Logicielles et Applications Métiers)</h3>
+        <ul>
+            <li>Conception & Développement d'applications (Web, Mobile, Desktop).</li>
+            <li>Maintenance applicative : correction de bugs et ajout de fonctionnalités.</li>
+            <li>Gestion de bases de données : modélisation et exploitation.</li>
+            <li>Tests & Déploiement de solutions logicielles personnalisées.</li>
+        </ul>
+    </div>
+</section>
+
+<!-- Page 3: CV -->
+<section id="cv">
+    <h1>CV</h1>
+    <div class="card">
+        <div class="pdf-container">
+            <embed src="cv.pdf" type="application/pdf">
+            <br>
+            <a href="cv.pdf" class="btn-download" download>Télécharger le CV (PDF)</a>
+        </div>
+    </div>
+</section>
+
+<!-- Page 4: Mon Entreprise -->
+<section id="entreprise">
+    <h1>Mon Entreprise</h1>
+    <div class="card">
+        <h3>Alternant Support Informatique – Exponens</h3>
+        <p><strong>L'entreprise :</strong> Exponens est un groupe de conseil, d'audit et d'expertise comptable de premier plan en Île-de-France. Avec plus de 500 collaborateurs, l'enjeu informatique y est critique pour garantir la sécurité et la disponibilité des données financières des clients.</p>
+        <br>
+        <h3>Mes missions principales :</h3>
+        <ul>
+            <li><strong>Gestion du parc (GLPI) :</strong> Inventaire automatisé, déploiement de postes et upgrades matériels (RAM/SSD).</li>
+            <li><strong>Support Niveaux 1 & 2 :</strong> Résolution d'incidents via GLPI et assistance à distance avec TeamViewer.</li>
+            <li><strong>Administration Cloud :</strong> Gestion des comptes utilisateurs et des licences Microsoft 365.</li>
+            <li><strong>Optimisation :</strong> Refonte de la checklist de configuration pour standardiser l'arrivée des nouveaux collaborateurs.</li>
+        </ul>
+    </div>
+</section>
+
+<!-- Page 5: Mes Projets École -->
+<section id="projets-ecole">
+    <h1>Mes Projets</h1>
+    <div class="project-grid">
+        <div class="card">
+            <h3>Projet École 1</h3>
+            <embed src="projet_ecole1.pdf" type="application/pdf" style="height: 300px;">
+            <a href="projet_ecole1.pdf" class="btn-download" download>Télécharger</a>
+        </div>
+        <div class="card">
+            <h3>Projet École 2</h3>
+            <embed src="projet_ecole2.pdf" type="application/pdf" style="height: 300px;">
+            <a href="projet_ecole2.pdf" class="btn-download" download>Télécharger</a>
+        </div>
+        <div class="card">
+            <h3>Projet École 3</h3>
+            <embed src="projet_ecole3.pdf" type="application/pdf" style="height: 300px;">
+            <a href="projet_ecole3.pdf" class="btn-download" download>Télécharger</a>
+        </div>
+    </div>
+</section>
+
+<!-- Page 6: Mes Projets Professionnels -->
+<section id="projets-pro">
+    <h1>Mes Projets Professionnels</h1>
+    <div class="project-grid">
+        <div class="card">
+            <h3>Projet Pro 1</h3>
+            <embed src="projet_pro1.pdf" type="application/pdf" style="height: 300px;">
+            <a href="projet_pro1.pdf" class="btn-download" download>Télécharger</a>
+        </div>
+        <div class="card">
+            <h3>Projet Pro 2</h3>
+            <embed src="projet_pro2.pdf" type="application/pdf" style="height: 300px;">
+            <a href="projet_pro2.pdf" class="btn-download" download>Télécharger</a>
+        </div>
+    </div>
+</section>
+
+<!-- Page 7: Veille Technologique -->
+<section id="veille">
+    <h1>Veille Technologique</h1>
+    <div class="card">
+        <h3>Zero Trust Architecture</h3>
+        <p>Zero Trust est une stratégie de cybersécurité basée sur le principe : « ne jamais faire confiance par défaut, toujours vérifier ». Chaque utilisateur, appareil ou service est considéré comme non fiable par défaut, même au sein du réseau interne.</p>
+        <p>Cette approche moderne est une réponse aux nouvelles menaces informatiques dans un contexte de télétravail, d’IoT, de cloud computing et de mobilité.</p>
+        <br>
+        <p>🔒 <strong>Principes clés :</strong> authentification forte (MFA), contrôle d’accès basé sur les rôles (RBAC), micro-segmentation, surveillance continue.</p>
+        <p>✅ <strong>Objectifs :</strong> limiter les mouvements latéraux, détecter plus rapidement les attaques, renforcer la sécurité.</p>
+        <p>📈 <strong>Enjeux :</strong> adoption progressive, intégration avec Azure AD, Google Zero Trust, et frameworks NIST.</p>
+        <p>🚀 <strong>Tendance actuelle :</strong> intégration avec l’intelligence artificielle, Zero Trust Edge, automatisation.</p>
+        <br>
+        <p><em>Pourquoi ce sujet ? Parce que Zero Trust devient un standard recommandé par l’ANSSI et le NIST. Il est essentiel d'anticiper les besoins de demain.</em></p>
+    </div>
+</section>
+
+<!-- Page 8: Tableau des réalisations -->
+<section id="tableau">
+    <h1>Tableau des Réalisations</h1>
+    <div class="card">
+        <div class="pdf-container">
+            <embed src="tableau_realisations.pdf" type="application/pdf">
+            <br>
+            <a href="tableau_realisations.pdf" class="btn-download" download>Télécharger le tableau (PDF)</a>
+        </div>
+    </div>
+</section>
+
+<!-- Page 9: Contact -->
+<section id="contact">
+    <h1>Contact</h1>
+    <div class="card contact-info">
+        <p><i class="fas fa-phone"></i> <strong>Téléphone :</strong> 07 57 58 24 41</p>
+        <p><i class="fas fa-envelope"></i> <strong>Email :</strong> <a href="mailto:lilia.agharmine@gmail.com">lilia.agharmine@gmail.com</a></p>
+        <p><i class="fab fa-linkedin"></i> <strong>LinkedIn :</strong> <a href="https://www.linkedin.com/in/lilia-agharmine/" target="_blank">Mon profil professionnel</a></p>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2024 Lilia AGHARMINE - Portfolio BTS SIO SISR</p>
+</footer>
+
+</body>
+</html>
